@@ -1,0 +1,12 @@
+{
+  "name": "seo-tag-monitor",
+  "version": "1.0.0",
+  "description": "Monitors GTM, GA4, and dataLayer health on specified URLs. Alerts via Slack/email on failure.",
+  "main": "check.js",
+  "scripts": {
+    "check": "node check.js"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0"
+  }
+}

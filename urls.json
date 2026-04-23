@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Homepage KSA AR Mobile",
+    "url": "https://www.almosafer.com/sa-ar",
+    "device": "mobile",
+    "gtmId": "",
+    "expectedEvents": ["page_view"]
+  },
+  {
+    "name": "Homepage KSA EN Desktop",
+    "url": "https://www.almosafer.com/sa-en",
+    "device": "desktop",
+    "gtmId": "",
+    "expectedEvents": ["page_view"]
+  },
+  {
+    "name": "Flight SRP KSA AR Mobile",
+    "url": "https://www.almosafer.com/ar/flights/jed-ruh",
+    "device": "mobile",
+    "gtmId": "",
+    "expectedEvents": ["content-view", "GA4_flight_search"]
+  },
+  {
+    "name": "Flight SRP KSA EN Mobile",
+    "url": "https://www.almosafer.com/en/flights/jed-ruh",
+    "device": "mobile",
+    "gtmId": "",
+    "expectedEvents": ["content-view", "GA4_flight_search"]
+  },
+  {
+    "name": "Flight SRP UAE EN Desktop",
+    "url": "https://www.almosafer.com/ae-en/flights/dxb-cai",
+    "device": "desktop",
+    "gtmId": "",
+    "expectedEvents": ["content-view"]
+  },
+  {
+    "name": "Hotel SRP KSA AR Mobile",
+    "url": "https://www.almosafer.com/sa-ar/hotels/riyadh",
+    "device": "mobile",
+    "gtmId": "",
+    "expectedEvents": ["page_view"]
+  },
+  {
+    "name": "Hotel SRP KSA EN Desktop",
+    "url": "https://www.almosafer.com/sa-en/hotels/riyadh",
+    "device": "desktop",
+    "gtmId": "",
+    "expectedEvents": ["page_view"]
+  },
+  {
+    "name": "Hotel SRP UAE EN Mobile",
+    "url": "https://www.almosafer.com/ae-en/hotels/dubai",
+    "device": "mobile",
+    "gtmId": "",
+    "expectedEvents": ["page_view"]
+  },
+  {
+    "name": "Activities KSA EN Mobile",
+    "url": "https://www.almosafer.com/sa-en/activities/riyadh",
+    "device": "mobile",
+    "gtmId": "",
+    "expectedEvents": ["page_view"]
+  },
+  {
+    "name": "Packages KSA EN Desktop",
+    "url": "https://www.almosafer.com/sa-en/packages",
+    "device": "desktop",
+    "gtmId": "",
+    "expectedEvents": ["page_view"]
+  }
+]
