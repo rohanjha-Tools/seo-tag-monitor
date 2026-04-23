@@ -1,72 +1,72 @@
 [
   {
     "name": "Homepage KSA AR Mobile",
-    "url": "https://www.almosafer.com/sa-ar",
+    "url": "https://www.almosafer.com/en/travel/airlines/saudi-arabian-airlines-baggage-allowance",
     "device": "mobile",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["page_view"]
   },
   {
     "name": "Homepage KSA EN Desktop",
-    "url": "https://www.almosafer.com/sa-en",
+    "url": "https://www.almosafer.com/en/travel/hotels/hotels-in-mecca-sa",
     "device": "desktop",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["page_view"]
   },
   {
     "name": "Flight SRP KSA AR Mobile",
-    "url": "https://www.almosafer.com/ar/flights/jed-ruh",
+    "url": "https://www.almosafer.com/en/travel/hotels",
     "device": "mobile",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["content-view", "GA4_flight_search"]
   },
   {
     "name": "Flight SRP KSA EN Mobile",
-    "url": "https://www.almosafer.com/en/flights/jed-ruh",
+    "url": "https://www.almosafer.com/en/hotel/details/atg/fairmont-makkah-clock-royal-tower-1127672",
     "device": "mobile",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["content-view", "GA4_flight_search"]
   },
   {
     "name": "Flight SRP UAE EN Desktop",
-    "url": "https://www.almosafer.com/ae-en/flights/dxb-cai",
+    "url": "https://www.almosafer.com/en/travel/property/hotel-apartments-in-united-arab-emirates",
     "device": "desktop",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["content-view"]
   },
   {
     "name": "Hotel SRP KSA AR Mobile",
-    "url": "https://www.almosafer.com/sa-ar/hotels/riyadh",
+    "url": "https://www.almosafer.com/en/travel/chain-hotel/accor-in-saudi-arabia-kingdom",
     "device": "mobile",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["page_view"]
   },
   {
     "name": "Hotel SRP KSA EN Desktop",
-    "url": "https://www.almosafer.com/sa-en/hotels/riyadh",
+    "url": "https://www.almosafer.com/en/travel/flights/riyadh-to-lucknow-flights-ruh-lko/saudi-arabian-airlines-sv",
     "device": "desktop",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["page_view"]
   },
   {
     "name": "Hotel SRP UAE EN Mobile",
-    "url": "https://www.almosafer.com/ae-en/hotels/dubai",
+    "url": "https://www.almosafer.com/en/travel/chain-hotel/accor-in-riyadh-sa",
     "device": "mobile",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["page_view"]
   },
   {
     "name": "Activities KSA EN Mobile",
-    "url": "https://www.almosafer.com/sa-en/activities/riyadh",
+    "url": "https://www.almosafer.com/en/travel/flights/riyadh-to-jeddah-flights-ruh-jed",
     "device": "mobile",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["page_view"]
   },
   {
     "name": "Packages KSA EN Desktop",
-    "url": "https://www.almosafer.com/sa-en/packages",
+    "url": "https://www.almosafer.com/en/travel/hotels/five-star-united-arab-emirates-hotels",
     "device": "desktop",
-    "gtmId": "",
+    "gtmId": "5B3XK6C",
     "expectedEvents": ["page_view"]
   }
 ]
